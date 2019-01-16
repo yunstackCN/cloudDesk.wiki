@@ -8,8 +8,14 @@
 
 3，对热门项目包装成产品。
 树莓派和arduinoh的社区很繁荣，项目不少
-树莓派http://shumeipai.nxez.com/tag/arduino
-arduinoh官网 https://www.arduino.cn
+
+树莓派
+
+http://shumeipai.nxez.com/tag/arduino
+
+arduinoh官网 
+
+https://www.arduino.cn
  
 产品定位.电子界的乐高
 
